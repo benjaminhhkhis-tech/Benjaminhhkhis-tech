@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hola, soy José Benjamín 👋
 
-<!--
-**benjaminhhkhis-tech/Benjaminhhkhis-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## quien soy 
 
-Here are some ideas to get you started:
+Soy una persona amable y actualmente estudio Desarrollo de Software en el Instituto Nacional de San Miguel Tepezontes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Me interesa la tecnología porque me parece algo creativo y útil. Mi objetivo es conseguir un trabajo relacionado con el desarrollo de software y la creación de aplicaciones.
+
+Actualmente estoy aprendiendo a utilizar ggithub, Vs Code, html, css y JavaScript. Antes trabajé con programación por bloques y ahora estoy dando el paso hacia el desarrollo web.
+
+## Mi meta
+
+Crear páginas web atractivas, útiles y fáciles de usar que ayuden a las personas y me permitan seguir creciendo como desarrollador.
+
+## Tecnologías que estoy aprendiendo
+
+- html
+- css
+- javascrit
+- Git
+- GitHub
+- Visual Studio Code
+
