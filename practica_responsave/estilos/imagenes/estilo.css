@@ -1,0 +1,119 @@
+/*aplica un calculo meas orientado de tamaños */
+*{ 
+    box-sizing: border-box
+    ;}
+    /*generar eestlo para el cuerpo de la pagia */
+    body{
+        margin: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+        background-color: pink;
+        color: black;
+        
+    }
+    /*las imagenes no se salen de su contendor */
+    img{
+        max-width: 100px;
+        height: auto;
+        display: block;
+    }
+    /*encavezado principa*/
+   
+    .encabezado{
+        background-color: rgb(97, 91, 91);
+        color:white;
+        padding: 20px;
+        text-align: center;
+    }
+
+    /*estio navegacion e coumna para celular*/
+    nav{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 15px;
+    }
+
+    /*estilo de enlaces de amnu*/
+    nav a {
+        color: white;
+        text-decoration: none;
+        background-color: pink;
+        padding: 10px;
+    }
+
+    /*seccion principal estilo*/
+    .hero{
+        padding: 30px 20px;
+        text-align: center;
+        background-color: white;
+    }
+
+    /*estilo de boton principa*/
+    .boton{
+        display: inline-block;
+        background-color: pink;
+        color: black;
+        padding: 12px 18px;
+        border-radius: 6px;
+        text-decoration: none;
+     margin-top: 10px;
+    }
+    /*section de servisios */
+    .seccion-servicios{
+        padding: 10px 20px;
+
+    }
+
+    .contenedor-targetas{
+
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+
+    }
+    /* taregta individual */
+    .tarjeta{
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow:rgb(23, 25, 16)
+
+    }
+
+    .tarjeta h3{
+        color: rgb(16, 16, 98);
+    }
+footer{ 
+         color:black;
+         text-align: center ;
+         padding: 15;
+
+}
+
+/* estilos para pantallas medianas y grandes*/
+/* cuando la onatala por ejemeplo 768 pixeles mas las targetas 
+cambiaran de columna o fila */
+
+@media(
+    min-width: 768px) {
+        nav{
+            flex-direction: row;
+            justify-content: center;
+
+        }
+        .hero{
+            padding: 60px 80px;
+        }
+        /*las taregatas comabian de coumna */
+        .contenedor-targetas{
+            flex-direction: row;
+
+        }
+        /* cada targeta ocupe el micmo espacio */
+        .tarjeta{
+            flex: 1;
+         }
+
+         
+          }
